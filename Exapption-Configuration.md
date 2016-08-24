@@ -14,14 +14,14 @@ Add the packagename of the app and save the settings.
 
 If you are using Gradle to build your Android application, add / modify allprojects configuration in the following manner:
 
-allprojects {
-    repositories {
-        jcenter()
-        maven {
-            url "http://dl.bintray.com/exapption/ExapptionSDK"
-        }
-    }
-}
+`allprojects {`
+    `repositories {`
+        `jcenter()`
+        `maven {`
+            `url "http://dl.bintray.com/exapption/ExapptionSDK"`
+        `}`
+    `}`
+`}`
 
 In the app gradle file add `compile 'com.exapption.sdk:exapption-android-sdk:x.x.x'` to the dependencies configuration.
 
