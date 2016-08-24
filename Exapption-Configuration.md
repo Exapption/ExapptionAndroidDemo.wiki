@@ -42,15 +42,15 @@ Under AndroidManifest.xml, make sure the Application class file is referred in t
 
 Add the following to your AndroidManifest.xml anywhere between the <application> tags
 
-        ````<receiver````
-            ````android:name="com.exapption.androidsdk.push.ExapptionMessageReceiver"````
-            ````android:exported="true"````
-            ````android:permission="com.google.android.c2dm.permission.SEND" >````
-            ````<intent-filter>````
-                ````<action android:name="com.google.android.c2dm.intent.RECEIVE" />````
-                ````<category android:name="YOUR_PACKAGE_NAME" />````
-            ````</intent-filter>````
-        ````</receiver>````
+        <receiver
+            android:name="com.exapption.androidsdk.push.ExapptionMessageReceiver"
+            android:exported="true"
+            android:permission="com.google.android.c2dm.permission.SEND" >
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+                <category android:name="YOUR_PACKAGE_NAME" />
+            </intent-filter>
+        </receiver>
 
         <receiver
             android:name="com.exapption.androidsdk.ui.ExapptionNotificationReceiver"
