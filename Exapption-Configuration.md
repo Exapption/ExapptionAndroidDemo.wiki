@@ -42,32 +42,32 @@ Under AndroidManifest.xml, make sure the Application class file is referred in t
 
 Add the following to your AndroidManifest.xml anywhere between the <application> tags
 
-      `  <receiver`
-            `android:name="com.exapption.androidsdk.push.ExapptionMessageReceiver"`
-            `android:exported="true"`
-            `android:permission="com.google.android.c2dm.permission.SEND" >`
-            `<intent-filter>`
-                `<action android:name="com.google.android.c2dm.intent.RECEIVE" />`
-                `<category android:name="YOUR_PACKAGE_NAME" />`
-            `</intent-filter>`
-        `</receiver>`
+        ````<receiver````
+            ````android:name="com.exapption.androidsdk.push.ExapptionMessageReceiver"````
+            ````android:exported="true"````
+            ````android:permission="com.google.android.c2dm.permission.SEND" >````
+            ````<intent-filter>````
+                ````<action android:name="com.google.android.c2dm.intent.RECEIVE" />````
+                ````<category android:name="YOUR_PACKAGE_NAME" />````
+            ````</intent-filter>````
+        ````</receiver>````
 
-        `<receiver`
-            `android:name="com.exapption.androidsdk.ui.ExapptionNotificationReceiver"`
-            `android:exported="false" >`
-            `<intent-filter>`
-                `<action android:name="YOUR_PACKAGE_NAME.EXAPPTION_NOTIFICATION_RECEIVER"/>`
-            `</intent-filter>`
-        `</receiver>`
+        <receiver
+            android:name="com.exapption.androidsdk.ui.ExapptionNotificationReceiver"
+            android:exported="false" >
+            <intent-filter>
+                <action android:name="YOUR_PACKAGE_NAME.EXAPPTION_NOTIFICATION_RECEIVER"/>
+            </intent-filter>
+        </receiver>
 
 
-        `<service`
-            `android:name="com.exapption.androidsdk.push.GCMIDListenerService"`
-            `android:exported="false" >`
-            `<intent-filter>`
-                `<action android:name="com.google.android.gms.iid.InstanceID" />`
-            `</intent-filter>`
-        `</service>`
+        <service
+            android:name="com.exapption.androidsdk.push.GCMIDListenerService"
+            android:exported="false" >
+            <intent-filter>
+                <action android:name="com.google.android.gms.iid.InstanceID" />
+            </intent-filter>
+        </service>
 
 Keep SenderID for the project in Google Developer Console and APP_KEY from Exapption admin page for your app handy and add the following meta-tags to your AndroidManifest.xml
 
