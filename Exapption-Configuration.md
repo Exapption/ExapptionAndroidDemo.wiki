@@ -14,14 +14,14 @@ Add the packagename of the app and save the settings.
 
 If you are using Gradle to build your Android application, add / modify allprojects configuration in the following manner:
 
-`allprojects {`
+<`allprojects {`
     `repositories {`
         `jcenter()`
         `maven {`
             `url "http://dl.bintray.com/exapption/ExapptionSDK"`
         `}`
     `}`
-`}`
+`}`>
 
 In the app gradle file add `compile 'com.exapption.sdk:exapption-android-sdk:x.x.x'` to the dependencies configuration.
 
@@ -40,7 +40,7 @@ Under AndroidManifest.xml, make sure the Application class file is referred in t
       `...  `
       `android:name=".Application">`
 
-Add the following to your AndroidManifest.xml anywhere between the <application> tags
+Add the following to your AndroidManifest.xml anywhere between the application tags
 
         <receiver
             android:name="com.exapption.androidsdk.push.ExapptionMessageReceiver"
